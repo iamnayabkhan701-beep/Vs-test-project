@@ -1,0 +1,91 @@
+
+.btnOuter{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 6px;
+
+
+}
+.contactBtn{
+    border: 2px solid #27AE60;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #27AE60;
+    font-weight: 400;
+}
+.callBtn{
+    padding: 6px 8px;
+    width: 80px;
+    border-radius: 8px;
+    font-size: 16px;
+    background: linear-gradient( to right, #0ACEFE#2699FB);
+}
+.heading{
+    font-weight: bolder;
+}
+.text{
+    font-size: 20px;
+    padding-top: 10px;
+
+}
+.hero_list{
+    list-style: none;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 33px;
+    color: #0A2134;
+    
+}
+.hero_list i{
+    color: #2699FB;
+}
+.BookDownBtn{
+    display: flex;
+    gap: 10px;
+}
+.bookBtn{
+    padding: 16px 40px;
+    font-size: 18px;
+    border-radius: 8px;
+    background: -o-linear-gradient(to right, #0ACEFE#2699FB);
+}    
+.downBtn{ 
+    padding: 16px 40px;
+    font-size: 18px;
+    border-radius: 8px; 
+}
+.form{
+    border: 2px solid rgb(179, 176, 176);
+    padding: 20px 30px;
+    width: 500px;
+    margin-left: 70px;
+}
+.formBtn{
+    width: 450px;
+}
+.heronav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid rgb(197, 195, 195); */
+    padding: 10px 12px;
+     box-shadow: 4px 4px 8px 4px rgba(77, 76, 76, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.linePara{
+    color: black;
+
+}
+.Highlights{
+    background-color:#F7FAFF;
+    padding: 30px;
+}
+.grid_card{
+    display: flex;
+    /* flex-direction: column; */
+    text-align: center;
+}
+.keyBtn{
+    width: 200px;
+    margin-left: 40%;
+}
